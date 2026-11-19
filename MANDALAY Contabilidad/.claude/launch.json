@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "contabilidad", "runtimeExecutable": "node", "runtimeArgs": ["server/main.mjs"], "port": 5180 },
+    { "name": "contabilidad-demo", "runtimeExecutable": "node", "runtimeArgs": ["server/main.mjs", "--demo"], "port": 5181 }
+  ]
+}

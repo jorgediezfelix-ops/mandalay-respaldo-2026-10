@@ -1,0 +1,14 @@
+{
+  "name": "mandalay-contabilidad",
+  "private": true,
+  "description": "Sistema de contabilidad, tesorería y control presupuestal de MANDALAY Riviera Maya (uso interno, confidencial).",
+  "type": "module",
+  "scripts": {
+    "start": "node server/main.mjs",
+    "demo": "node server/main.mjs --demo",
+    "test": "node tests/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
